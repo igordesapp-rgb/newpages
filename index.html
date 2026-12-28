@@ -7,24 +7,24 @@
 <title>SMS pages: before and after</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#eef0f4;color:#14171f;font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+html{color-scheme:dark}body{background:#000;color:#fff;font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{width:min(1320px,100% - 40px);margin:auto;padding:56px 0 72px}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px;margin-bottom:36px}
 h1{font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
-header p{margin-top:8px;color:#4d5463}
-.zip{padding:14px 22px;border-radius:12px;background:#14171f;color:#fff;font-weight:600;text-decoration:none}.zip:hover{background:#2b3040}
+header p{margin-top:8px;color:#a9afbc}
+.zip{padding:14px 22px;border-radius:12px;background:#fff;color:#000;font-weight:600;text-decoration:none}.zip:hover{background:#d9dce3}
 ul{list-style:none;display:grid;gap:28px}
-li{background:#fff;border-radius:24px;padding:28px}
+li{background:#121317;border-radius:24px;padding:28px}
 .nm{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px;margin-bottom:18px}
-h2{font-size:25px;line-height:1.25;letter-spacing:-.02em}.nm a{color:#4d5463;font-size:15px;text-underline-offset:4px}.nm a:hover{color:#14171f}
+h2{font-size:25px;line-height:1.25;letter-spacing:-.02em}.nm a{color:#a9afbc;font-size:15px;text-underline-offset:4px}.nm a:hover{color:#fff}
 .par{display:grid;grid-template-columns:1fr 44px 1fr;gap:18px;align-items:center}
-.par svg{width:100%;margin-top:34px;fill:none;stroke:#14171f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-figcaption{font-weight:600;margin-bottom:9px;color:#5d6473}.depois figcaption{color:#0a7a3d}
-.tela{container-type:size;aspect-ratio:10/9;overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px #d5d9e2,0 14px 34px #1c25401f}
+.par svg{width:100%;margin-top:34px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+figcaption{font-weight:600;margin-bottom:9px;color:#a9afbc}.depois figcaption{color:#4ade80}
+.tela{container-type:size;aspect-ratio:10/9;overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px #30333c}
 .tela img{display:block;width:100%;height:auto;animation:rola var(--t) ease-in-out infinite;animation-play-state:paused}
 .on .tela img{animation-play-state:running}.on .par:hover img{animation-play-state:paused}
 @keyframes rola{0%,7%{transform:none}48%,57%{transform:translateY(min(0px,calc(-100% + 100cqh)))}97%,to{transform:none}}
-a:focus-visible,.tela:focus-visible{outline:3px solid #3b62f6;outline-offset:4px}
+a:focus-visible,.tela:focus-visible{outline:3px solid #8aa4ff;outline-offset:4px}
 @media(max-width:700px){main{padding:36px 0 48px;width:calc(100% - 20px)}li{padding:16px 12px;border-radius:18px}h2{font-size:21px}.par{grid-template-columns:1fr 18px 1fr;gap:6px}.tela{border-radius:10px}figcaption{font-size:15px}}
 @media(hover:none){.pc{display:none}}
 @media(prefers-reduced-motion:reduce){.tela{overflow-y:auto}.tela img{animation:none}}
@@ -34,15 +34,25 @@ a:focus-visible,.tela:focus-visible{outline:3px solid #3b62f6;outline-offset:4px
 <main>
 <header><div><h1>SMS pages: before and after</h1><p>The screens scroll on their own.<span class="pc"> Hover to pause.</span></p></div><a class="zip" href="newspages-base44.zip" download>Download all 9 pages (zip)</a></header>
 <ul>
-<li style="--t:18s"><div class="nm"><h2>Alpha Wire Daily</h2><a href="alpha-wire-daily/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
-<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/alpha-wire-daily-antes.webp" width="1000" height="901" alt="Alpha Wire Daily: full old page"></div></figure>
+<li style="--t:25s"><div class="nm"><h2>Street Ideas</h2><a href="street-ideas/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
+<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/street-ideas-antes.webp" width="1000" height="1870" alt="Street Ideas: full old page"></div></figure>
 <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
-<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/alpha-wire-daily-depois.webp" width="1000" height="1296" alt="Alpha Wire Daily: full new page"></div></figure>
+<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/street-ideas-depois.webp" width="1000" height="1788" alt="Street Ideas: full new page"></div></figure>
+</div></li>
+<li style="--t:27s"><div class="nm"><h2>Trading Ideas</h2><a href="trading-ideas/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
+<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/trading-ideas-antes.webp" width="1000" height="1261" loading="lazy" alt="Trading Ideas: full old page"></div></figure>
+<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
+<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/trading-ideas-depois.webp" width="1000" height="2032" loading="lazy" alt="Trading Ideas: full new page"></div></figure>
 </div></li>
 <li style="--t:33s"><div class="nm"><h2>Daily Edge Report</h2><a href="daily-edge-report/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
 <figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/daily-edge-report-antes.webp" width="1000" height="1499" loading="lazy" alt="Daily Edge Report: full old page"></div></figure>
 <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
 <figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/daily-edge-report-depois.webp" width="1000" height="2633" loading="lazy" alt="Daily Edge Report: full new page"></div></figure>
+</div></li>
+<li style="--t:18s"><div class="nm"><h2>Alpha Wire Daily</h2><a href="alpha-wire-daily/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
+<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/alpha-wire-daily-antes.webp" width="1000" height="901" loading="lazy" alt="Alpha Wire Daily: full old page"></div></figure>
+<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
+<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/alpha-wire-daily-depois.webp" width="1000" height="1296" loading="lazy" alt="Alpha Wire Daily: full new page"></div></figure>
 </div></li>
 <li style="--t:26s"><div class="nm"><h2>Krypton Street</h2><a href="krypton-street/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
 <figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/krypton-street-antes.webp" width="1000" height="1003" loading="lazy" alt="Krypton Street: full old page"></div></figure>
@@ -68,16 +78,6 @@ a:focus-visible,.tela:focus-visible{outline:3px solid #3b62f6;outline-offset:4px
 <figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/stock-news-trends-antes.webp" width="1000" height="1061" loading="lazy" alt="Stock News Trends: full old page"></div></figure>
 <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
 <figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/stock-news-trends-depois.webp" width="1000" height="1724" loading="lazy" alt="Stock News Trends: full new page"></div></figure>
-</div></li>
-<li style="--t:25s"><div class="nm"><h2>Street Ideas</h2><a href="street-ideas/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
-<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/street-ideas-antes.webp" width="1000" height="1870" loading="lazy" alt="Street Ideas: full old page"></div></figure>
-<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
-<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/street-ideas-depois.webp" width="1000" height="1788" loading="lazy" alt="Street Ideas: full new page"></div></figure>
-</div></li>
-<li style="--t:27s"><div class="nm"><h2>Trading Ideas</h2><a href="trading-ideas/index.html" target="_blank" rel="noopener">Open the new page</a></div><div class="par">
-<figure class="antes"><figcaption>Before</figcaption><div class="tela" tabindex="0"><img src="comparativo/trading-ideas-antes.webp" width="1000" height="1261" loading="lazy" alt="Trading Ideas: full old page"></div></figure>
-<svg viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h42M34 3l10 9-10 9"/></svg>
-<figure class="depois"><figcaption>After</figcaption><div class="tela" tabindex="0"><img src="comparativo/trading-ideas-depois.webp" width="1000" height="2032" loading="lazy" alt="Trading Ideas: full new page"></div></figure>
 </div></li>
 </ul>
 </main>
