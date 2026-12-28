@@ -22,6 +22,7 @@ h2{font-size:25px;line-height:1.25;letter-spacing:-.02em}.nm a{color:#a9afbc;fon
 figcaption{font-weight:600;margin-bottom:9px;color:#a9afbc}.depois figcaption{color:#4ade80}
 .tela{container-type:size;aspect-ratio:10/9;overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px #30333c}
 .tela img{display:block;width:100%;height:auto;animation:rola var(--t) ease-in-out infinite;animation-play-state:paused}
+.antes .tela img{filter:contrast(.72) saturate(.7) brightness(.82)}
 .on .tela img{animation-play-state:running}.on .par:hover img{animation-play-state:paused}
 @keyframes rola{0%,7%{transform:none}48%,57%{transform:translateY(min(0px,calc(-100% + 100cqh)))}97%,to{transform:none}}
 a:focus-visible,.tela:focus-visible{outline:3px solid #8aa4ff;outline-offset:4px}
